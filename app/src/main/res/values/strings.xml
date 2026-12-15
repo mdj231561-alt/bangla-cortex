@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">বাংলা কটেক্স</string>
+    <string name="nav_trade">ট্রেড</string>
+    <string name="nav_wallet">ওয়ালেট</string>
+    <string name="nav_bonus">বোনাস</string>
+    <string name="nav_history">ইতিহাস</string>
+    <string name="demo_mode_badge">ডেমো সিমুলেশন</string>
+</resources>

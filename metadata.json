@@ -1,0 +1,6 @@
+{
+  "name": "বাংলা কটেক্স",
+  "description": "বাংলায় আপ-ডাউন ক্যান্ডেলস্টিক গেম ও ডেমো ট্রেডিং শেখার অ্যাপ — স্বর্ণ ও শেয়ার বাজারের সিমুলেশন, ডেমো বিকাশ/নগদ ওয়ালেট, রেফারেল কমিশন ও মাসিক বোনাস।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
