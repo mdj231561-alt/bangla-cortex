@@ -19,11 +19,7 @@ jobs:
           java-version: '17'
           distribution: 'temurin'
           cache: 'gradle'
-
-      - name: Setup Android SDK
-        uses: android-actions/setup-android@v3
-
-      - name: Ensure debug keystore exists for CI build
+          - name: Ensure debug keystore exists for CI build
         run: |
           if [ ! -f debug.keystore ]; then
             keytool -genkeypair -v \
